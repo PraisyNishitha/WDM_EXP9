@@ -1,9 +1,6 @@
-## EX9 Preprocessing on Twitter Data using Rapidminer
-### NAME: Praisy Nisihtha J 
-### REG NO: 212224100042
-### DATE: 07.12.2026
-### AIM: 
-To implement preprocessing technique on Twitter Data using Rapidminer
+### EX9 Preprocessing on Twitter Data using Rapidminer
+### DATE: 8-12-2026
+### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
 RapidMiner provides data mining and machine learning procedures including: data loading and transformation (ETL), data preprocessing and visualization, 
@@ -29,8 +26,15 @@ for this purpose.
 
 
 ### Output:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+The Twitter dataset containing 31,962 examples was successfully processed using RapidMiner. Text preprocessing operations were performed, and the processed dataset and word list were generated.
+<img width="1920" height="1080" alt="Screenshot (250)" src="https://github.com/user-attachments/assets/22baf4ff-41ed-4f97-9e95-b7905a572b99" />
+<img width="1920" height="1080" alt="Screenshot (251)" src="https://github.com/user-attachments/assets/0d63a45d-1583-415a-bce8-ca3de7ad54ee" />
+<img width="1920" height="1080" alt="Screenshot (254)" src="https://github.com/user-attachments/assets/e33af391-b045-4f32-a9e6-8f37ba289603" />
+
+
+
+
 ### Result:
-Thus, the preprocessing technique on Twitter Data using Rapidminer was implemented successfully.
+Thus, preprocessing techniques on Twitter data were successfully implemented using Altair RapidMiner Studio.
+
+One small note: Indha latest screenshot execution successful-nu confirm pannudhu; number removal rule add pannirukkiya-nu mattum screenshot-la theriyala.
